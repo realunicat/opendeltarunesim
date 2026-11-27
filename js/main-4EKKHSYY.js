@@ -33821,7 +33821,7 @@ var zE = (() => {
         return q1Q === q1b;
       },
       'baQUt': "drsim:",
-      'rjDer': "https://deltarunesim.com/api/vote",
+      'rjDer': "/api/vote",
       'TJUfo': "/api/vote",
       'BcCNS': function (q1Q, q1b) {
         return q1Q === q1b;
@@ -33830,7 +33830,7 @@ var zE = (() => {
       'yRDRP': "xYkTL"
     };
     try {
-      return location.hostname === "drsim.localhost" || location.protocol === "drsim:" ? "https://deltarunesim.com/api/vote" : "/api/vote";
+      return location.hostname === "drsim.localhost" || location.protocol === "drsim:" ? "/api/vote" : "/api/vote";
     } catch {
       return "/api/vote";
     }
@@ -36569,7 +36569,7 @@ var lK = a(() => {
   }, "countdownText"),
   lL = "drsim.cry.v1",
   lA = 2,
-  lU = a(() => location.hostname === "drsim.localhost" || location.protocol === "drsim:" ? "https://deltarunesim.com/api/cry" : "/api/cry", "cryURL"),
+  lU = a(() => location.hostname === "drsim.localhost" || location.protocol === "drsim:" ? "/api/cry" : "/api/cry", "cryURL"),
   lB = null,
   ls = 0;
 try {
@@ -104498,7 +104498,7 @@ var RI8 = RlL,
   RIR = "https://discord.gg/deltarunesim",
   RIq = "https://x.com/deltarunesim",
   RIN = "https://www.tiktok.com/@deltarunesim",
-  RIV = "https://deltarunesim.com/",
+  RIV = location.origin + "/",
   RIJ = "beta";
 try {
   document.documentElement.classList.add("app-up");
@@ -105118,12 +105118,12 @@ async function RIp() {
       'DtpGW': function (q1t, q1S) {
         return q1t(q1S);
       },
-      'TWdzF': "Link copied: deltarunesim.com",
+      'TWdzF': "Link copied: this site",
       'eYIFt': "copied",
       'sLzFZ': function (q1t, q1S, q20) {
         return q1t(q1S, q20);
       },
-      'CGPSL': "Copy this link: deltarunesim.com",
+      'CGPSL': "Copy this link:",
       'dpeWU': "shown"
     },
     R = {};
@@ -105136,10 +105136,10 @@ async function RIp() {
     if (q1S && q1S.name === "AbortError") return "cancelled";
   }
   try {
-    return await navigator.clipboard.writeText(RIV), XK("Link copied: deltarunesim.com"), "copied";
+    return await navigator.clipboard.writeText(RIV), XK("Link copied: this site"), "copied";
   } catch {}
   const q1v = {};
-  return q1v.ms = 0x1770, XK("Copy this link: deltarunesim.com", q1v), "shown";
+  return q1v.ms = 0x1770, XK("Copy this link:", q1v), "shown";
 }
 a(RIp, "shareLink");
 function RIW() {
@@ -107513,7 +107513,7 @@ var Rb0 = "online",
       return false;
     }
   })(),
-  Rb3 = Rb2 ? "https://deltarunesim.com/api/online" : "/api/online",
+  Rb3 = Rb2 ? "/api/online" : "/api/online",
   Rb4 = (() => {
     const c = {};
     c.cYRDf = function (q1b, q1v) {
@@ -107896,7 +107896,7 @@ var Rbg = 'lb',
       return false;
     }
   })(),
-  Rbm = RbP ? "https://deltarunesim.com/api/lb" : "/api/lb",
+  Rbm = RbP ? "/api/lb" : "/api/lb",
   RbF = (() => {
     const c = {};
     c.srDto = function (q1b, q1v) {

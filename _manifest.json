@@ -4,9 +4,9 @@
   "title": "New menus",
   "date": "2026-11-06",
   "built": "2026-11-26T05:18:52.565Z",
-  "bytes": 958601984,
+  "bytes": 954750659,
   "headers": {
-    "Content-Security-Policy": "default-src 'none'; script-src 'self' 'wasm-unsafe-eval' https://static.cloudflareinsights.com https://challenges.cloudflare.com; worker-src 'self'; frame-src https://challenges.cloudflare.com; connect-src 'self' ipc: http://ipc.localhost wss://*.trycloudflare.com https://deltarunesim.com https://www.deltarunesim.com https://cloudflareinsights.com https://challenges.cloudflare.com https://catboy.best https://api.nerinyan.moe https://dl.nerinyan.moe https://osu.direct https://storage.osu.direct; img-src 'self' data: blob:; media-src 'self' blob: data: https://b.ppy.sh https://osu.direct; style-src 'self' 'unsafe-inline'; font-src 'self' data:; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-ancestors *",
+    "Content-Security-Policy": "default-src 'none'; script-src 'self' 'wasm-unsafe-eval' https://static.cloudflareinsights.com https://challenges.cloudflare.com; worker-src 'self'; frame-src https://challenges.cloudflare.com; connect-src 'self' ipc: http://ipc.localhost wss://*.trycloudflare.com https://cloudflareinsights.com https://challenges.cloudflare.com https://catboy.best https://api.nerinyan.moe https://dl.nerinyan.moe https://osu.direct https://storage.osu.direct; img-src 'self' data: blob:; media-src 'self' blob: data: https://b.ppy.sh https://osu.direct; style-src 'self' 'unsafe-inline'; font-src 'self' data:; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-ancestors *",
     "X-Content-Type-Options": "nosniff",
     "Referrer-Policy": "no-referrer",
     "Permissions-Policy": "camera=(), microphone=(), geolocation=(), usb=(), serial=(), hid=(), bluetooth=(), payment=(), midi=(), display-capture=(), fullscreen=(self), gamepad=(self), screen-wake-lock=(self)",
@@ -14708,8 +14708,8 @@
       "sha256": "3aeaf0adc169b4306e8efb21bf61fa39eb5fa1499eff8a3a219eae19e96728aa"
     },
     "js/boot0-c614651b.js": {
-      "size": 16131,
-      "sha256": "5b1e6446a1af7ac1d99a2158b97cacc3375536164b58bd3cda0f500a61423822"
+      "size": 60,
+      "sha256": "9bb699ea82d3332422be9bbac6f32d74005ddecf4ae08c8c0758e4e29624ee6b"
     },
     "js/boot1-15964dfa.js": {
       "size": 72395,
@@ -14752,8 +14752,8 @@
       "sha256": "2efb82e0ef164e33ca2f41810611941bd873f34a7638f9906bf2c0cf59a5fe02"
     },
     "js/c-3KRFGFG4.js": {
-      "size": 116835,
-      "sha256": "de3abc467addfbf0aa4c886fc724ae1157c1389d5b97fb27e7f212acc9772473"
+      "size": 30286,
+      "sha256": "2ef2dd7b95ab4c10f8724d98fe2bfa7e6057dc89d8c18febf6f8de80e3f47ee8"
     },
     "js/c-3VTYJQGG.js": {
       "size": 21791,
@@ -15288,8 +15288,8 @@
       "sha256": "69324fe133b34ffae9a2270cc9c0d2b286824e8f1b8a9116f447a8ccf8ea9b86"
     },
     "js/c-UP7LE7CI.js": {
-      "size": 772751,
-      "sha256": "3da196026264276f5357e83d5289dc51a88a44fd0acb1f695f5adc5688a2de08"
+      "size": 460382,
+      "sha256": "3cd60a5a5f50fab774c00208a13d9a024c066ed49bb22c1a4b060340b1c04cff"
     },
     "js/c-UTK7DAFY.js": {
       "size": 3950,
@@ -15496,8 +15496,8 @@
       "sha256": "22b92b9b6d0c42b6531c9e3022139c33a36ea0607f240037094e2329be455ad5"
     },
     "js/main-4EKKHSYY.js": {
-      "size": 7438550,
-      "sha256": "eb8f3ba87ae8b6a716ca152fcb7370c86363e132678bb39a8fa7af6b0b2d5295"
+      "size": 4002214,
+      "sha256": "4804d01879c88e4fe7b46f77ed9d74187a8950e0566440dd9af14680aade4b40"
     },
     "js/oracle-NLJI23NZ.js": {
       "size": 4319,
