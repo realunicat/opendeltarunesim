@@ -817,7 +817,6 @@ function Wz(W, K) {
 }
 E(Wz, 'applyMember');
 function Wt(W, K) {
-  W4();
   let WR = X(K);
   if (q.customTeam = 0x0, q.partyNotice = null, WR && typeof WR == 'object') {
     let Wl = WR.slots && WR.slots.length === 0x3 && WR.slots[0x0] === 0x1 && WR.slots[0x1] === 0x2 && WR.slots[0x2] === 0x3 && !WR.slots.some(Wy => WR.roster && WR.roster[Wy] && !WR.roster[Wy].story),
@@ -959,4 +958,6 @@ function WL() {
   return q.mnfight === 0x1 && !R.all('obj_base_writer').some(K => !K.destroyed && K.halt === 0x5);
 }
 E(WL, 'nodialogWantsZ');
+function W3() {}
+function W5() {}
 export { W3 as a, W5 as b, WK as c, Wf as d, Wq as e, WD as f, Wt as g, Wi as h, WY as i, WZ as j, WU as k };

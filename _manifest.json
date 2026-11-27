@@ -4,7 +4,7 @@
   "title": "New menus",
   "date": "2026-11-06",
   "built": "2026-11-26T05:18:52.565Z",
-  "bytes": 954616140,
+  "bytes": 954616166,
   "headers": {
     "Content-Security-Policy": "default-src 'none'; script-src 'self' 'wasm-unsafe-eval' https://static.cloudflareinsights.com https://challenges.cloudflare.com; worker-src 'self'; frame-src https://challenges.cloudflare.com; connect-src 'self' ipc: http://ipc.localhost wss://*.trycloudflare.com https://cloudflareinsights.com https://challenges.cloudflare.com https://catboy.best https://api.nerinyan.moe https://dl.nerinyan.moe https://osu.direct https://storage.osu.direct; img-src 'self' data: blob:; media-src 'self' blob: data: https://b.ppy.sh https://osu.direct; style-src 'self' 'unsafe-inline'; font-src 'self' data:; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-ancestors *",
     "X-Content-Type-Options": "nosniff",
@@ -14752,8 +14752,8 @@
       "sha256": "2efb82e0ef164e33ca2f41810611941bd873f34a7638f9906bf2c0cf59a5fe02"
     },
     "js/c-3KRFGFG4.js": {
-      "size": 30286,
-      "sha256": "2ef2dd7b95ab4c10f8724d98fe2bfa7e6057dc89d8c18febf6f8de80e3f47ee8"
+      "size": 30312,
+      "sha256": "6491d22f4d02e06475b568ee16d2aa531c5aa9509ab1989b69c89658c23e4345"
     },
     "js/c-3VTYJQGG.js": {
       "size": 21791,
