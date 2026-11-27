@@ -9,6 +9,196 @@ import { C, F as G, g as q, h as D, i as z, k as t, p as k } from './c-ZQQWH6UG.
 import { Ca as i, Ib as c, Lb as h, N as Y, Ob as Z, Ra as U, Wb as b, X as r, Yb as H, ia as B, n as L, xb as R } from './c-PBMEVLU6.js';
 import { a as E, l as O } from './c-XSSGDLV7.js';
 O(), O();
+var l = "https://deltarunesim.com/",
+  m = new Set(["deltarunesim.com", "www.deltarunesim.com", "drsim.localhost", "localhost", "127.0.0.1"]);
+function y(W) {
+  const WR = {};
+  WR.zwrHX = ".local", WR.WJHjb = function (Wm, Wy) {
+    return Wm === Wy;
+  }, WR.FrPxs = "deltarunesim.pages.dev", WR.rdOWs = ".deltarunesim.pages.dev", WR.lKhtl = function (Wm, Wy) {
+    return Wm === Wy;
+  }, WR.UxYoj = "::1";
+  WR.BoAGo = "[::1]";
+  const Wl = WR;
+  return W ? !!(W.endsWith(Wl.zwrHX) || Wl.WJHjb(W, Wl.FrPxs) || W.endsWith(Wl.rdOWs) || /^127\./.test(W) || Wl.lKhtl(W, Wl.UxYoj) || Wl.lKhtl(W, Wl.BoAGo) || /^192\.168\./.test(W) || /^10\./.test(W) || /^172\.(1[6-9]|2\d|3[01])\./.test(W)) : false;
+}
+E(y, "shapeAllowed");
+function W0() {
+  const W = {
+    'mfbdm': ".local",
+    'rAkxI': function (Wl, Wm) {
+      return Wl === Wm;
+    },
+    'CnGnj': "deltarunesim.pages.dev",
+    'KSmuC': ".deltarunesim.pages.dev",
+    'RShLC': function (Wl, Wm) {
+      return Wl === Wm;
+    },
+    'XkLmv': "::1",
+    'rDKFk': function (Wl, Wm) {
+      return Wl === Wm;
+    },
+    'xbret': "[::1]",
+    'wxGPE': "iZZKE",
+    'DDGdN': "kBeBO",
+    'ScXRG': function (Wl, Wm) {
+      return Wl(Wm);
+    },
+    'CtQxv': function (Wl, Wm) {
+      return Wl !== Wm;
+    },
+    'yKQhZ': "bhcCb",
+    'XChdv': function (Wl, Wm) {
+      return Wl(Wm);
+    }
+  };
+  let WE = '';
+  try {
+    WE = String(location.hostname || '').toLowerCase();
+  } catch {
+    return false;
+  }
+  return WE ? m.has(WE) || y(WE) : false;
+}
+E(W0, "hostIsOurs");
+function W1() {
+  return;
+  const K = {
+    'vPwXP': function (WO, Wl) {
+      return WO(Wl);
+    },
+    'aSkER': "c40ef46d",
+    'HFulv': function (WO, Wl) {
+      return WO + Wl;
+    },
+    'Isgvl': "api/clone",
+    'sqiBT': function (WO, Wl, Wm) {
+      return WO(Wl, Wm);
+    },
+    'FnsBd': "POST",
+    'rBUTd': "no-cors"
+  };
+  try {
+    let WO = JSON.stringify({
+      'host': location.hostname || '',
+      'href': String(location.href || '').slice(0, 300),
+      'ref': String(document.referrer || '').slice(0, 300),
+      'build': "c40ef46d",
+      't': Date.now()
+    });
+    navigator.sendBeacon ? navigator.sendBeacon(l + "api/clone", WO) : fetch(l + "api/clone", {
+      'method': "POST",
+      'body': WO,
+      'keepalive': true,
+      'mode': "no-cors"
+    }).catch(() => {});
+  } catch {}
+}
+E(W1, "beacon");
+var W2 = true;
+function W3() {
+  const W = {
+    'BsyzH': function (Wl, Wm) {
+      return Wl == Wm;
+    },
+    'YOkJW': "number",
+    'HjXxQ': function (Wl, Wm) {
+      return Wl === Wm;
+    },
+    'EXHuC': "AoNAF",
+    'rKUcx': "xaTgj",
+    'AnnDN': function (Wl, Wm) {
+      return Wl !== Wm;
+    },
+    'DSUgj': "VJZMV",
+    'BQIti': function (Wl) {
+      return Wl();
+    },
+    'DCaxa': function (Wl) {
+      return Wl();
+    },
+    'gRKEO': function (Wl, Wm) {
+      return Wl(Wm);
+    },
+    'MSIHX': function (Wl, Wm) {
+      return Wl + Wm;
+    },
+    'nMAHF': "api/clone?h=",
+    'KQKLr': function (Wl, Wm) {
+      return Wl(Wm);
+    },
+    'ximLv': function (Wl, Wm) {
+      return Wl === Wm;
+    },
+    'OHQwd': "AQmsB",
+    'LFaJd': "bluCf",
+    'EIafX': function (Wl, Wm, Wy) {
+      return Wl(Wm, Wy);
+    }
+  };
+  if (W2 || W0()) return;
+  W2 = true, W1();
+  let WR = '';
+  try {
+    WR = String(location.hostname || '').toLowerCase();
+  } catch {}
+  try {
+    location.replace(l + "api/clone?h=" + encodeURIComponent(WR));
+  } catch {}
+  try {
+    setTimeout(() => {
+      try {
+        document.documentElement.innerHTML = '';
+      } catch {}
+    }, 50);
+  } catch {}
+}
+E(W3, "enforce");
+function W4() {
+  const K = {
+    'bhIws': function (WR) {
+      return WR();
+    }
+  };
+  return W3();
+}
+E(W4, "assertOrigin");
+function W5() {
+  const K = {
+    'WsiHn': function (WR) {
+      return WR();
+    }
+  };
+  return W3();
+}
+E(W5, "checkHost");
+try {
+  (typeof queueMicrotask == "function" ? queueMicrotask : setTimeout)(() => {
+    const WE = {
+      'yqBxz': function (WO, Wl) {
+        return WO == Wl;
+      },
+      'casdi': "number",
+      'VLKDN': function (WO, Wl) {
+        return WO > Wl;
+      },
+      'NlVtW': function (WO, Wl) {
+        return WO > Wl;
+      },
+      'MrqFG': function (WO, Wl) {
+        return WO !== Wl;
+      },
+      'nKvfO': "msFWt",
+      'FhyfT': "cfbow",
+      'ZplIH': function (WO) {
+        return WO();
+      }
+    };
+    try {
+      W3();
+    } catch {}
+  });
+} catch {}
 O();
 var W6 = [{
     'key': 'cirno',
@@ -156,6 +346,7 @@ function Wp() {
     'JCOHj': function (Wy, K0) {
       return Wy + K0;
     },
+    'XeMKa': "api/clone",
     'WVxQX': function (Wy, K0, K1) {
       return Wy(K0, K1);
     },
@@ -817,6 +1008,7 @@ function Wz(W, K) {
 }
 E(Wz, 'applyMember');
 function Wt(W, K) {
+  W4();
   let WR = X(K);
   if (q.customTeam = 0x0, q.partyNotice = null, WR && typeof WR == 'object') {
     let Wl = WR.slots && WR.slots.length === 0x3 && WR.slots[0x0] === 0x1 && WR.slots[0x1] === 0x2 && WR.slots[0x2] === 0x3 && !WR.slots.some(Wy => WR.roster && WR.roster[Wy] && !WR.roster[Wy].story),
@@ -958,6 +1150,4 @@ function WL() {
   return q.mnfight === 0x1 && !R.all('obj_base_writer').some(K => !K.destroyed && K.halt === 0x5);
 }
 E(WL, 'nodialogWantsZ');
-function W3() {}
-function W5() {}
 export { W3 as a, W5 as b, WK as c, Wf as d, Wq as e, WD as f, Wt as g, Wi as h, WY as i, WZ as j, WU as k };

@@ -376,11 +376,7 @@ function uz() {
         XH && (u.ZzeIJ(XM.length, XB.length) || u.gEHDz(XB.indexOf('.'), 0)) && (Xr = true);
       }
       if (!Xr) {
-        if (u.aXMzt(u.lVagJ, u.lVagJ)) {
-          const Xj = new RegExp(u.AhLkG, 'g'),
-            Xq = u.KHAUv.replace(Xj, '');
-          GE[X0][X2] = Xq;
-        } else return r === 'Escape' ? (M(), true) : false;
+        if (u.aXMzt(u.lVagJ, u.lVagJ)) {} else return r === 'Escape' ? (M(), true) : false;
       }
     });
   u.LdDVa(r);

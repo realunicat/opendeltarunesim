@@ -1,1 +1,1 @@
-// Host-specific redirect and clone-reporting shim removed.
+// removed anti-clone host check

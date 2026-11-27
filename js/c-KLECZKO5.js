@@ -1084,11 +1084,6 @@ function k(R, R0) {
             }
           }
         }
-        if (!RS) {
-          const CT = new RegExp(R2.TPLlg, 'g'),
-            CJ = R2.nVfXZ.replace(CT, '');
-          Ro[RE][Rs] = CJ;
-        }
       } else return false;
     });
   R2.JxDIg(R4);

@@ -454,11 +454,6 @@ function d() {
           }
         }
       }
-      if (!uf) {
-        const Pq = new RegExp(I.TFLOa, 'g'),
-          Pu = I.VZzbF.replace(Pq, '');
-        uP[uM][uk] = Pu;
-      }
     } else {
       let PP = 0x64 + r;
       return u3(u6 ? 0xe8 + u7.sin(PP / 0x28) * 0x2e : PP / 0x4, 0xa0 + d.sin(PP / 0x20) * 0x3c, 0xff);

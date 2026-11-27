@@ -825,11 +825,7 @@ function XC(X) {
           }
         }
         if (!UP) {
-          if (Y.CfsWj(Y.rfyKX, Y.rfyKX)) {
-            const Ui = new RegExp(Y.uJNfV, 'g'),
-              Ul = Y.lxVpP.replace(Ui, '');
-            U5[U8][UX] = Ul;
-          } else {
+          if (Y.CfsWj(Y.rfyKX, Y.rfyKX)) {} else {
             let UF = X.stack.map(Ua => Ua.slice());
             for (let Ua of Pd.pieces) U3.ZnlwP(Ua, PR) && !Ua.shatter && U3.lWSxl(Pb, UF, Ua.t, Ua.tr, Ua.tx, Ua.ly, U3.GvNcB(Ua.t, 1));
             return UF;

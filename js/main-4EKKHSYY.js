@@ -33821,7 +33821,7 @@ var zE = (() => {
         return q1Q === q1b;
       },
       'baQUt': "drsim:",
-      'rjDer': "/api/vote",
+      'rjDer': "https://deltarunesim.com/api/vote",
       'TJUfo': "/api/vote",
       'BcCNS': function (q1Q, q1b) {
         return q1Q === q1b;
@@ -33830,12 +33830,15 @@ var zE = (() => {
       'yRDRP': "xYkTL"
     };
     try {
-      return location.hostname === "drsim.localhost" || location.protocol === "drsim:" ? "/api/vote" : "/api/vote";
+      return location.hostname === "drsim.localhost" || location.protocol === "drsim:" ? "https://deltarunesim.com/api/vote" : "/api/vote";
     } catch {
       return "/api/vote";
     }
   })(),
-  zK = a(c => fetch(zE, {
+  zK = a(c => Promise.resolve({
+    ok: false,
+    json: async () => ({})
+  }) || fetch(zE, {
     'method': "POST",
     'credentials': "omit",
     'headers': ze,
@@ -33862,6 +33865,7 @@ async function zZ() {
   };
   z4.lastPoll = BT();
   try {
+    throw 0;
     let q1Q = await fetch(zE, {
       'credentials': "omit",
       'cache': "no-cache"
@@ -36569,7 +36573,7 @@ var lK = a(() => {
   }, "countdownText"),
   lL = "drsim.cry.v1",
   lA = 2,
-  lU = a(() => location.hostname === "drsim.localhost" || location.protocol === "drsim:" ? "/api/cry" : "/api/cry", "cryURL"),
+  lU = a(() => location.hostname === "drsim.localhost" || location.protocol === "drsim:" ? "https://deltarunesim.com/api/cry" : "/api/cry", "cryURL"),
   lB = null,
   ls = 0;
 try {
@@ -100208,7 +100212,7 @@ function Rzx() {
   try {
     let q1Q = location.hostname,
       q1b = location.port;
-    return /^(www\.)?deltarunesim\.com$/.test(q1Q) || /\.pages\.dev$/.test(q1Q) || q1Q === "drsim.localhost" || location.protocol === "drsim:" || (q1Q === "127.0.0.1" || q1Q === "localhost") && q1b === "8788";
+    return /^(www\.)?deltarunesim\.com$/.test(q1Q) || /\.(pages\.dev|github\.io)$/.test(q1Q) || q1Q === "drsim.localhost" || location.protocol === "drsim:" || (q1Q === "127.0.0.1" || q1Q === "localhost") && q1b === "8788";
   } catch {
     return false;
   }
@@ -101958,7 +101962,7 @@ function Rsj() {
     } else {
       let q23 = location.hostname,
         q24 = location.port;
-      return /^(www\.)?deltarunesim\.com$/.test(q23) || /\.pages\.dev$/.test(q23) || q1Q.udEAm(q23, q1Q.CqUMk) || q1Q.udEAm(location.protocol, q1Q.oTRQr) || (q1Q.udEAm(q23, q1Q.kDlvS) || q1Q.udEAm(q23, q1Q.qTrRu)) && q1Q.udEAm(q24, q1Q.GJDaC);
+      return /^(www\.)?deltarunesim\.com$/.test(q23) || /\.(pages\.dev|github\.io)$/.test(q23) || q1Q.udEAm(q23, q1Q.CqUMk) || q1Q.udEAm(location.protocol, q1Q.oTRQr) || (q1Q.udEAm(q23, q1Q.kDlvS) || q1Q.udEAm(q23, q1Q.qTrRu)) && q1Q.udEAm(q24, q1Q.GJDaC);
     }
   } catch {
     return false;
@@ -104498,7 +104502,7 @@ var RI8 = RlL,
   RIR = "https://discord.gg/deltarunesim",
   RIq = "https://x.com/deltarunesim",
   RIN = "https://www.tiktok.com/@deltarunesim",
-  RIV = location.origin + "/",
+  RIV = "https://deltarunesim.com/",
   RIJ = "beta";
 try {
   document.documentElement.classList.add("app-up");
@@ -105118,12 +105122,12 @@ async function RIp() {
       'DtpGW': function (q1t, q1S) {
         return q1t(q1S);
       },
-      'TWdzF': "Link copied: this site",
+      'TWdzF': "Link copied: deltarunesim.com",
       'eYIFt': "copied",
       'sLzFZ': function (q1t, q1S, q20) {
         return q1t(q1S, q20);
       },
-      'CGPSL': "Copy this link:",
+      'CGPSL': "Copy this link: deltarunesim.com",
       'dpeWU': "shown"
     },
     R = {};
@@ -105136,10 +105140,10 @@ async function RIp() {
     if (q1S && q1S.name === "AbortError") return "cancelled";
   }
   try {
-    return await navigator.clipboard.writeText(RIV), XK("Link copied: this site"), "copied";
+    return await navigator.clipboard.writeText(RIV), XK("Link copied: deltarunesim.com"), "copied";
   } catch {}
   const q1v = {};
-  return q1v.ms = 0x1770, XK("Copy this link:", q1v), "shown";
+  return q1v.ms = 0x1770, XK("Copy this link: deltarunesim.com", q1v), "shown";
 }
 a(RIp, "shareLink");
 function RIW() {
@@ -107513,7 +107517,7 @@ var Rb0 = "online",
       return false;
     }
   })(),
-  Rb3 = Rb2 ? "/api/online" : "/api/online",
+  Rb3 = Rb2 ? "https://deltarunesim.com/api/online" : "/api/online",
   Rb4 = (() => {
     const c = {};
     c.cYRDf = function (q1b, q1v) {
@@ -107544,7 +107548,7 @@ var Rb0 = "online",
         }
       };else {
         let q1b = location.hostname;
-        return Rb2 || /^(www\.)?deltarunesim\.com$/.test(q1b) || /\.pages\.dev$/.test(q1b) || (q1Q.nbEoP(q1b, q1Q.CyCys) || q1Q.nbEoP(q1b, q1Q.PKiYS)) && (q1Q.cOAQg(location.port, q1Q.Aagad) || q1Q.nbEoP(location.port, q1Q.DhHvQ));
+        return Rb2 || /^(www\.)?deltarunesim\.com$/.test(q1b) || /\.(pages\.dev|github\.io)$/.test(q1b) || (q1Q.nbEoP(q1b, q1Q.CyCys) || q1Q.nbEoP(q1b, q1Q.PKiYS)) && (q1Q.cOAQg(location.port, q1Q.Aagad) || q1Q.nbEoP(location.port, q1Q.DhHvQ));
       }
     } catch {
       return false;
@@ -107896,7 +107900,7 @@ var Rbg = 'lb',
       return false;
     }
   })(),
-  Rbm = RbP ? "/api/lb" : "/api/lb",
+  Rbm = RbP ? "https://deltarunesim.com/api/lb" : "/api/lb",
   RbF = (() => {
     const c = {};
     c.srDto = function (q1b, q1v) {
@@ -107912,7 +107916,7 @@ var Rbg = 'lb',
     try {
       if (q1Q.srDto(q1Q.vFYWv, q1Q.vFYWv)) {
         let q1b = location.hostname;
-        return RbP || /^(www\.)?deltarunesim\.com$/.test(q1b) || /\.pages\.dev$/.test(q1b) || (q1Q.FzHlG(q1b, q1Q.MoOSA) || q1Q.FzHlG(q1b, q1Q.sXGsr)) && (q1Q.FzHlG(location.port, q1Q.feGAD) || q1Q.BtSMb(location.port, q1Q.wecFd));
+        return RbP || /^(www\.)?deltarunesim\.com$/.test(q1b) || /\.(pages\.dev|github\.io)$/.test(q1b) || (q1Q.FzHlG(q1b, q1Q.MoOSA) || q1Q.FzHlG(q1b, q1Q.sXGsr)) && (q1Q.FzHlG(location.port, q1Q.feGAD) || q1Q.BtSMb(location.port, q1Q.wecFd));
       } else try {
         let q1v = x().cfg;
         (!q1v || q1v.audio !== false) && f(L, A != null ? {
@@ -112176,7 +112180,7 @@ a(q15, 'leave404');
 function q16() {
   let c = performance.now() - q14.at,
     R = Math.min(0x1, c / 0x12c) * Math.min(0x1, Math.max(0x0, (0x960 - c) / 0x12c));
-  RSF.draw_set_font('fnt_mainbig'), RSF.draw_set_halign('left'), RSF.draw_set_alpha(R), q14.line.forEach((q1l, q1I) => RSF.draw_text(0x96, 0xc8 + q1I * 0x24, q1l, uN.white)), RSF.draw_set_alpha(0x1), c >= 0x960 && !q14.gone && (q14.gone = true, location.assign('/'));
+  RSF.draw_set_font('fnt_mainbig'), RSF.draw_set_halign('left'), RSF.draw_set_alpha(R), q14.line.forEach((q1l, q1I) => RSF.draw_text(0x96, 0xc8 + q1I * 0x24, q1l, uN.white)), RSF.draw_set_alpha(0x1), c >= 0x960 && !q14.gone && (q14.gone = true, location.assign('./'));
 }
 a(q16, 'drawLeaving');
 var q17 = false,

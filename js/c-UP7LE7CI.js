@@ -5176,7 +5176,7 @@ async function VA(g, V) {
     },
     'ihMCs': "YJnDz",
     'YZhwG': "win",
-    'qXjFz': location.origin + "/#share=",
+    'qXjFz': "https://deltarunesim.com/#share=",
     'LBizh': "ABCDEFGHIJKL",
     'qhPrB': function (Zr, Zy) {
       return Zr < Zy;
@@ -5197,7 +5197,7 @@ async function VA(g, V) {
     const Zy = {};
     Zy.spec = V, Zy.outcome = "win", Zy.score = 0x18696, Zy.hits = 0x3, Zy.frames = g.length, Zy.endSig = 0xffffffff;
     let Zs = Zy;
-    ZH = (location.origin + "/#share=" + (await ZQ.encodeCode(Zs, {
+    ZH = ("https://deltarunesim.com/#share=" + (await ZQ.encodeCode(Zs, {
       'inputs': Ze,
       'sign': "ABCDEFGHIJKL"
     }))).length;
@@ -5262,7 +5262,7 @@ var VI = "sharecard",
   VF = [10, 7],
   Vj = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5],
   Vp = 48,
-  VM = location.hostname,
+  VM = "deltarunesim.com",
   Vf = "DELTARUNE FIGHT SIMULATOR",
   VY = "Fan-made. DELTARUNE and UNDERTALE (C) Toby Fox.",
   Vu = ['C1', 'C2', 'C3'];
